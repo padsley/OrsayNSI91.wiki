@@ -6,6 +6,6 @@ First of all, the raw Midas files (RXXX_Y) must be converted into sorted ROOT fi
 
 For the version of the analyser which is found in this directory, you need to use the 'old' files. However, if you look carefully, there's a file called 'sorter.cpp' which should do the sorting for you if you tell it what numbers you would like to sort. Ain't that nice.
 
-Instructions for Midas2ROOT:
+Instructions for Midas2ROOT: https://github.com/padsley/OrsayNSI91/wiki/MIDAS2ROOT
 
 Instructions for the main sort code: 
